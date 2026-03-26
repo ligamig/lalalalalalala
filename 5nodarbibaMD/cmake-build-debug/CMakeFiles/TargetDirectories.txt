@@ -1,0 +1,5 @@
+C:/Users/ligam/CLionProjects/5nodarbibaMD/cmake-build-debug/CMakeFiles/5nodarbibaMD.dir
+C:/Users/ligam/CLionProjects/5nodarbibaMD/cmake-build-debug/CMakeFiles/uzd_2.dir
+C:/Users/ligam/CLionProjects/5nodarbibaMD/cmake-build-debug/CMakeFiles/uzd_3.dir
+C:/Users/ligam/CLionProjects/5nodarbibaMD/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/ligam/CLionProjects/5nodarbibaMD/cmake-build-debug/CMakeFiles/rebuild_cache.dir
